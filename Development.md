@@ -24,10 +24,6 @@ The current development policy defines required regression, source quality, stat
 
 Develop on version-specific branches and follow protected PR review, CI and the applicable hardware acceptance before release. The project’s release notes record supported scope and upgrade guidance. The Wiki is maintained as a documentation milestone independently of controller releases.
 
-| Version | Scope |
-| --- | --- |
-| v0.4.0 | Released with hardware acceptance for IPv4 NAT on the tested stock Asuswrt PPPoE setup. |
-| v0.4.5 | Planned DHCP WAN and additional routed IPv4 address validation. |
-| v0.5.0 | Planned telemetry and monitoring. |
+The next planned milestone covers DHCP WAN and additional routed IPv4 addresses. Web management is planned in phases, starting with telemetry and an optional read-only dashboard, followed by secure configuration editing and then advanced administration and diagnostics. See the repository roadmap for current milestone versions, scope and outstanding hardware validation.
 
 [Releases](https://github.com/Ballantin/asus-ai-router-controller/releases) · [Changelog](https://github.com/Ballantin/asus-ai-router-controller/blob/main/CHANGELOG.md) · [Roadmap and open validation](https://github.com/Ballantin/asus-ai-router-controller/blob/main/ROADMAP.md)
